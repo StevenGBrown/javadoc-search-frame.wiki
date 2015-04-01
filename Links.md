@@ -8,7 +8,7 @@ http://www.teria.com/~koseki/tools/gm/javadoc_isearch/index.html
 
 # Blog entries
 
-TomÃ¡Å¡ KramÃ¡r - java.net.Blog  
+TOMÁŠ KRAMÁR - java.net.Blog  
 *27th May 2008*  
 http://tkramar.blogspot.com/2008/05/making-javadoc-bit-more-usable.html
 
