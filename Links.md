@@ -3,9 +3,6 @@
 Ohloh Project Page  
 https://www.ohloh.net/p/javadoc-search-frame
 
-Original home page at userscripts.org  
-http://userscripts.org/scripts/show/23200
-
 The Javadoc Incremental Search script (forerunner of this project)  
 http://www.teria.com/~koseki/tools/gm/javadoc_isearch/index.html
 
