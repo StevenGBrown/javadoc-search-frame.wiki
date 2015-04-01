@@ -1,43 +1,41 @@
-﻿#summary Changes made for each release.
-
 # Google Chrome Extension #
 
 | 23 Jul 2014 | 1.5.1 |
-|:------------|:------|
+| ------------| ------|
 
   * Menu mode: Update Ohloh URL to http://code.openhub.net/
 
 | 04 May 2014 | 1.5 |
-|:------------|:----|
+| ------------| ----|
 
   * Options will automatically be synced to any Chrome browser that the user is logged into.
   * Redesigned the options page.
-  * Menu mode: Update koders URL to http://code.ohloh.net/ ([issue 7](https://code.google.com/p/javadoc-search-frame/issues/detail?id=7))
-  * Menu mode: Add [GrepCode](http://grepcode.com/) search. ([issue 7](https://code.google.com/p/javadoc-search-frame/issues/detail?id=7))
-  * Retain focus when auto-opening a link in Google Chrome. ([issue 12](https://code.google.com/p/javadoc-search-frame/issues/detail?id=12))
+  * Menu mode: Update koders URL to http://code.ohloh.net/ (#7)
+  * Menu mode: Add [GrepCode](http://grepcode.com/) search. (#7)
+  * Retain focus when auto-opening a link in Google Chrome. (#12)
   * The Camel Case search now matches packages in the same way as Eclipse, i.e. "j.l.O" matches "java.lang.Object".
   * Add a "Help" link next to the "Options" link.
 
 | 05 Feb 2014 | 1.4.6 |
-|:------------|:------|
+| ------------| ------|
 
-  * Recognise the interface links created by the Java 8 Javadoc tool. ([issue 9](https://code.google.com/p/javadoc-search-frame/issues/detail?id=9))([issue 10](https://code.google.com/p/javadoc-search-frame/issues/detail?id=10))
+  * Recognise the interface links created by the Java 8 Javadoc tool. (#9)(#10)
   * The keyboard shortcuts can now be configured from the extensions page.
   * Requires Google Chrome 25 or later.
 
 | 21 Aug 2013 | 1.4.5 |
-|:------------|:------|
+| ------------| ------|
 
 | 30 Dec 2012 | 1.4.4 |
-|:------------|:------|
+| ------------| ------|
 
-  * The Ctrl+Shift+S and Ctrl+Shift+A shortcuts now work from any frame. ([issue 3](https://code.google.com/p/javadoc-search-frame/issues/detail?id=3))
-  * When viewing a single package, clicking on a class link opens the correct page. ([issue 5](https://code.google.com/p/javadoc-search-frame/issues/detail?id=5))
+  * The Ctrl+Shift+S and Ctrl+Shift+A shortcuts now work from any frame. (#3)
+  * When viewing a single package, clicking on a class link opens the correct page. (#5)
   * The `escape` button now removes only the currently displayed portion of the search query in recent versions of Google Chrome, which matches the behaviour of the clear button (x). It would previously clear the entire field.
   * Requires Google Chrome 18 or later.
 
 | 10 Oct 2011 | 1.4.3 |
-|:------------|:------|
+| ------------| ------|
 
   * Fixed timing issue that sometimes stopped the links from appearing.
   * Clarify message displayed when the options cannot be configured.
@@ -45,53 +43,56 @@
   * Requires Google Chrome 14 or later.
 
 | 25 Jan 2011 | 1.4.2 |
-|:------------|:------|
+| ------------| ------|
 
   * Added support for Javadoc pages served from the top level of a domain, e.g. `http://javadoc.hudson-labs.org`.
 
 | 01 Jan 2011 | 1.4.1 |
-|:------------|:------|
+| ------------| ------|
 
   * Reduced occurrence of timing issue that sometimes prevented the links from appearing.
 
 | 27 Dec 2010 | 1.4 |
-|:------------|:----|
+| ------------| ----|
 
   * Re-enabled the HTML5 search field.
 
 | 15 Aug 2010 | 1.3.1 |
-|:------------|:------|
+| ------------| ------|
 
   * Reverted back to version 1.2 behavior until [Webkit Bug 34393](https://bugs.webkit.org/show_bug.cgi?id=34393) is fixed in the stable channel.
 
 | 15 Aug 2010 | 1.3 |
-|:------------|:----|
+| ------------| ----|
 
   * Now uses an HTML5 search field.
 
 | 28 May 2010 | 1.2 |
-|:------------|:----|
+| ------------| ----|
 
   * Added support for `https://` Javadoc pages.
 
 | 12 May 2010 | 1.1 |
-|:------------|:----|
+| ------------| ----|
 
   * Method search is now supported for `file://` URLs.<br>
 <ul><li>Added <code>MEMBER_NAME</code> and <code>FIELD_NAME</code> as synonyms of <code>METHOD_NAME</code> in the menu options.<br>
 </li><li>Focus is now given to the search field via the HTML5 autofocus attribute, if it is supported by the browser.</li></ul>
 
-<table><thead><th> 30 Dec 2009 </th><th> 1.0 </th></thead><tbody></tbody></table>
+| 30 Dec 2009 | 1.0 |
+| ----------- | --- |
 
 <ul><li>Now available as a Google Chrome Extension, supported by Google Chrome 4.</li></ul>
 
 <h1>Greasemonkey (Mozilla Firefox and Safari)</h1>
 
-<table><thead><th> 23 Jul 2014 </th><th> 1.5.1 </th></thead><tbody></tbody></table>
+| 23 Jul 2014 | 1.5.1 |
+| ----------- | ----- |
 
 <ul><li>Menu mode: Update Ohloh URL to <a href='http://code.openhub.net/'>http://code.openhub.net/</a></li></ul>
 
-<table><thead><th> 04 May 2014 </th><th> 1.5 </th></thead><tbody></tbody></table>
+| 04 May 2014 | 1.5 |
+| ----------- | --- |
 
 <ul><li>Redesigned the options page.<br>
 </li><li>Menu mode: Update koders URL to <a href='http://code.ohloh.net/'>http://code.ohloh.net/</a> (<a href='https://code.google.com/p/javadoc-search-frame/issues/detail?id=7'>issue 7</a>)<br>
@@ -99,33 +100,39 @@
 </li><li>The Camel Case search now matches packages in the same way as Eclipse, i.e. "j.l.O" matches "java.lang.Object".<br>
 </li><li>Add a "Help" link next to the "Options" link.</li></ul>
 
-<table><thead><th> 05 Feb 2014 </th><th> 1.4.6 </th></thead><tbody></tbody></table>
+| 05 Feb 2014 | 1.4.6 |
+| ----------- | ----- |
 
 <ul><li>Recognise the interface links created by the Java 8 Javadoc tool. (<a href='https://code.google.com/p/javadoc-search-frame/issues/detail?id=9'>issue 9</a>)(<a href='https://code.google.com/p/javadoc-search-frame/issues/detail?id=10'>issue 10</a>)</li></ul>
 
-<table><thead><th> 21 Aug 2013 </th><th> 1.4.5 </th></thead><tbody></tbody></table>
+| 21 Aug 2013 | 1.4.5 |
+| ----------- | ----- |
 
 <ul><li>Compatible with Mozilla Firefox 22. (<a href='https://code.google.com/p/javadoc-search-frame/issues/detail?id=6'>issue 6</a>)</li></ul>
 
-<table><thead><th> 30 Dec 2012 </th><th> 1.4.4 </th></thead><tbody></tbody></table>
+| 30 Dec 2012 | 1.4.4 |
+| ----------- | ----- |
 
 <ul><li>The clear button (x) is now displayed again in recent versions of Mozilla Firefox. (<a href='https://code.google.com/p/javadoc-search-frame/issues/detail?id=4'>issue 4</a>)<br>
 </li><li>When viewing a single package, clicking on a class link opens the correct page. (<a href='https://code.google.com/p/javadoc-search-frame/issues/detail?id=5'>issue 5</a>)</li></ul>
 
-<table><thead><th> 10 Oct 2011 </th><th> 1.4.3 </th></thead><tbody></tbody></table>
+| 10 Oct 2011 | 1.4.3 |
+| ----------- | ----- |
 
 <a href='http://code.google.com/p/javadoc-search-frame/downloads/detail?name=javadoc_search_frame_1_4_3.user.js'>Download</a>
 
 <ul><li>Clarify message displayed when the options cannot be configured.</li></ul>
 
-<table><thead><th> 12 May 2010 </th><th> 1.1 </th></thead><tbody></tbody></table>
+| 12 May 2010 | 1.1 |
+| ----------- | --- |
 
 <a href='http://code.google.com/p/javadoc-search-frame/downloads/detail?name=javadoc_search_frame_20100512.user.js'>Download</a>
 
 <ul><li>Added <code>MEMBER_NAME</code> and <code>FIELD_NAME</code> as synonyms of <code>METHOD_NAME</code> in the menu options.<br>
 </li><li>Focus is now given to the search field via the HTML5 autofocus attribute, if it is supported by the browser.</li></ul>
 
-<table><thead><th> 30 Dec 2009 </th><th> 1.0 </th></thead><tbody></tbody></table>
+| 30 Dec 2009 | 1.0 |
+| ----------- | --- |
 
 <a href='http://code.google.com/p/javadoc-search-frame/downloads/detail?name=javadoc_search_frame_20091230.user.js'>Download</a>
 
@@ -140,20 +147,23 @@ Search functionality:<br>
 Supported pages:<br>
 <ul><li>The package links are now displayed even for Javadoc pages that do not have a package frame, e.g. <a href='http://www.zentus.com/sqlitejdbc/api/'>http://www.zentus.com/sqlitejdbc/api/</a></li></ul>
 
-<table><thead><th> 13 Jun 2009 </th></thead><tbody></tbody></table>
+| 13 Jun 2009 |
+| ----------- |
 
 <a href='http://code.google.com/p/javadoc-search-frame/downloads/detail?name=javadoc_search_frame_20090613.user.js'>Download</a>
 
 <ul><li>Added support for Google Chrome 2 and 3.</li></ul>
 
-<table><thead><th> 22 Mar 2009 </th></thead><tbody></tbody></table>
+| 22 Mar 2009 |
+| ----------- |
 
 <a href='http://code.google.com/p/javadoc-search-frame/downloads/detail?name=javadoc_search_frame_20090322.user.js'>Download</a>
 
 Search functionality:<br>
 <ul><li>The package depth is now taken into account when determining the best match. A lower package depth is preferred.</li></ul>
 
-<table><thead><th> 21 Mar 2009 </th></thead><tbody></tbody></table>
+| 21 Mar 2009 |
+| ----------- |
 
 <a href='http://code.google.com/p/javadoc-search-frame/downloads/detail?name=javadoc_search_frame_20090321.user.js'>Download</a>
 
@@ -174,7 +184,8 @@ Supported pages:<br>
 <ul><li>Can now handle Javadoc pages that are embedded within another frame, i.e. <a href='http://publib.boulder.ibm.com/infocenter/ablxhelp/v8r4m0/index.jsp?topic=/com.ibm.db2.abx.java.doc/841doc/blox/index.html'>http://publib.boulder.ibm.com/infocenter/ablxhelp/v8r4m0/index.jsp?topic=/com.ibm.db2.abx.java.doc/841doc/blox/index.html</a>
 </li><li>Can now handle the Jetty Source XRef pages, i.e. <a href='http://jetty.mortbay.org/xref/index.html'>http://jetty.mortbay.org/xref/index.html</a></li></ul>
 
-<table><thead><th> 9 Jan 2009 </th></thead><tbody></tbody></table>
+| 9 Jan 2009 |
+| ---------- |
 
 <a href='http://code.google.com/p/javadoc-search-frame/downloads/detail?name=javadoc_search_frame.user.js'>Download</a>
 
@@ -184,12 +195,14 @@ Supported pages:<br>
 Supported pages:<br>
 <ul><li>Can now handle Javadoc pages that do not have title attributes for the class anchor tags (e.g. <a href='http://www.cise.ufl.edu/~dgoldste/oop/oop-javadoc/'>http://www.cise.ufl.edu/~dgoldste/oop/oop-javadoc/</a>) or that have additional whitespace.</li></ul>
 
-<table><thead><th> 3 Mar 2008 </th></thead><tbody></tbody></table>
+| 3 Mar 2008 |
+| ---------- |
 
 Supported pages:<br>
 <ul><li>Can now handle Javadoc pages that do not have package frames, e.g. <a href='http://www.zentus.com/sqlitejdbc/api/'>http://www.zentus.com/sqlitejdbc/api/</a></li></ul>
 
-<table><thead><th> 24 Feb 2008 </th></thead><tbody></tbody></table>
+| 24 Feb 2008 |
+| ----------- |
 
 Initial release. This is a fork of the Javadoc Incremental Search user script version 0.5 available at <a href='http://www.teria.com/~koseki/tools/gm/javadoc_isearch/index.html'>http://www.teria.com/~koseki/tools/gm/javadoc_isearch/index.html</a>.<br>
 <br>
