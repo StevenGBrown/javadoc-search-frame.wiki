@@ -1,41 +1,27 @@
-﻿#summary More information and blog sightings.
+﻿# More information
 
-<p>
-Ohloh Project Page<br />
-<a href='https://www.ohloh.net/p/javadoc-search-frame'>https://www.ohloh.net/p/javadoc-search-frame</a>
-</p>
+Ohloh Project Page  
+https://www.ohloh.net/p/javadoc-search-frame
 
-<p>
-Original home page at userscripts.org<br />
-<a href='http://userscripts.org/scripts/show/23200'>http://userscripts.org/scripts/show/23200</a>
-<p />
+Original home page at userscripts.org  
+http://userscripts.org/scripts/show/23200
 
-<p>
-The Javadoc Incremental Search script (forerunner of this project)<br />
-<a href='http://www.teria.com/~koseki/tools/gm/javadoc_isearch/index.html'>http://www.teria.com/~koseki/tools/gm/javadoc_isearch/index.html</a>
-</p>
+The Javadoc Incremental Search script (forerunner of this project)  
+http://www.teria.com/~koseki/tools/gm/javadoc_isearch/index.html
 
-<b>Blog entries</b>
+# Blog entries
 
-<p>
-TomÃ¡Å¡ KramÃ¡r - java.net.Blog<br />
-<i>27th May 2008</i><br />
-<a href='http://tkramar.blogspot.com/2008/05/making-javadoc-bit-more-usable.html'>http://tkramar.blogspot.com/2008/05/making-javadoc-bit-more-usable.html</a>
-</p>
+TomÃ¡Å¡ KramÃ¡r - java.net.Blog  
+*27th May 2008*  
+http://tkramar.blogspot.com/2008/05/making-javadoc-bit-more-usable.html
 
-<b>Forums</b>
+# Forums
 
-<p>
-Stack Overflow: Comfortable Javadoc?<br />
-<a href='http://stackoverflow.com/questions/1779407/comfortable-javadoc-api-in-the-browser-web-application'>http://stackoverflow.com/questions/1779407/comfortable-javadoc-api-in-the-browser-web-application</a>
-</p>
+Stack Overflow: Comfortable Javadoc?  
+http://stackoverflow.com/questions/1779407/comfortable-javadoc-api-in-the-browser-web-application
 
-<p>
-Stack Overflow: Are there some good and modern alternatives to Javadoc?<br />
-<a href='http://stackoverflow.com/questions/1026553/are-there-some-good-and-modern-alternatives-to-javadoc'>http://stackoverflow.com/questions/1026553/are-there-some-good-and-modern-alternatives-to-javadoc</a>
-</p>
+Stack Overflow: Are there some good and modern alternatives to Javadoc?  
+http://stackoverflow.com/questions/1026553/are-there-some-good-and-modern-alternatives-to-javadoc
 
-<p>
-Reddit<br />
-<a href='http://www.reddit.com/r/java/comments/cu9kn/javadocsearchframe_javadoc_incremental_search_for/'>http://www.reddit.com/r/java/comments/cu9kn/javadocsearchframe_javadoc_incremental_search_for/</a>
-</p>
+Reddit  
+http://www.reddit.com/r/java/comments/cu9kn/javadocsearchframe_javadoc_incremental_search_for/
