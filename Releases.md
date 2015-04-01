@@ -1,5 +1,10 @@
 # Google Chrome Extension #
 
+| 01 Apr 2015 | 1.5.2 |
+| ----------- | ------|
+
+  * Project moved to [Github](https://github.com/StevenGBrown/javadoc-search-frame)
+
 | 23 Jul 2014 | 1.5.1 |
 | ------------| ------|
 
@@ -85,6 +90,11 @@
   * Now available as a Google Chrome Extension, supported by Google Chrome 4.
 
 # Greasemonkey (Mozilla Firefox and Safari)
+
+| 01 Apr 2015 | 1.5.2 |
+| ----------- | ------|
+
+  * Project moved to [Github](https://github.com/StevenGBrown/javadoc-search-frame)
 
 | 23 Jul 2014 | 1.5.1 |
 | ----------- | ----- |
