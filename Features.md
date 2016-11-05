@@ -1,5 +1,3 @@
-# Features
-
 ## Search by simple name
 ![Search by simple name](https://raw.githubusercontent.com/wiki/StevenGBrown/javadoc-search-frame/images/simple.png)
 
