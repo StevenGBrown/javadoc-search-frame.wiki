@@ -1,12 +1,11 @@
 # How to Build #
 
 Install:
-  * Mercurial (http://mercurial.selenic.com/)
-  * Python (http://www.python.org/)
+  * Git (https://git-scm.com/)
+  * Python 2 (http://www.python.org/)
   * Closure Linter (https://developers.google.com/closure/utilities/)
 
-Use Mercurial to create a clone of the repository on your hard drive:
-> `hg clone https://code.google.com/p/javadoc-search-frame/`
+Make a local clone of the GitHub repository.
 
 To build on Linux:
 > `python build.py`
@@ -33,7 +32,7 @@ When testing manually, see [Features](Features.md) for a list of test cases.
   * Update the version number in the `version.txt` file.
   * Run the build (see How to Build).
   * Perform a final test (see How to Test).
-  * Use Mercurial to tag the release changeset. Push the tag.
+  * Use Git to tag the release changeset. Push the tag.
   * Upload the Greasemonkey user script to Greasy Fork.
   * Upload the Google Chrome extension to the developer dashboard.
   * Update the [Releases](Releases.md) wiki page.
