@@ -19,7 +19,8 @@ Press the `@` key to display a menu for the package or class currently at the to
 ![Menu mode](https://raw.githubusercontent.com/wiki/StevenGBrown/javadoc-search-frame/images/menu.png)
 
 ## Keyboard shortcuts
-Press Enter to open the class or Ctrl+Enter to open the class in a new tab. See also [[Keyboard Shortcuts|KeyboardShortcuts]].
+Press Enter to open the class or Ctrl+Enter to open the class in a new tab.  
+See also [[Keyboard Shortcuts|KeyboardShortcuts]].
 
 ## Options
 See [[Options|Options]].
