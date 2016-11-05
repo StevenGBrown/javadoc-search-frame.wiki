@@ -1,6 +1,6 @@
 ﻿# More information
 
-Ohloh Project Page  
+OpenHub project page for old repository hosted on Google Code
 https://www.ohloh.net/p/javadoc-search-frame
 
 The Javadoc Incremental Search script (forerunner of this project)  
