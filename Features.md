@@ -15,14 +15,14 @@ Press the `#` key to display the methods and fields of the package or class curr
 ![Class member search](https://raw.githubusercontent.com/wiki/StevenGBrown/javadoc-search-frame/images/class_members.png)
 
 ## Menu mode
-Press the `@` key to display a menu for the package or class currently at the top of the search list. Then enter a number to select an item from the list. The contents of this menu can be configured through the [Options](Options.md) page.  
+Press the `@` key to display a menu for the package or class currently at the top of the search list. Then enter a number to select an item from the list. The contents of this menu can be configured through the [[Options|Options]] page.  
 ![Menu mode](https://raw.githubusercontent.com/wiki/StevenGBrown/javadoc-search-frame/images/menu.png)
 
 ## Keyboard shortcuts
-Press Enter to open the class or Ctrl+Enter to open the class in a new tab. See also [KeyboardShortcuts](KeyboardShortcuts.md).
+Press Enter to open the class or Ctrl+Enter to open the class in a new tab. See also [[Keyboard Shortcuts|KeyboardShortcuts]].
 
 ## Options
-See [Options](Options.md).
+See [[Options|Options]].
 
 # Ideas or Suggestions?
 Add an issue to the bug tracker:
