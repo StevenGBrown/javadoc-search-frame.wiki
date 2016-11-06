@@ -1,11 +1,13 @@
-While the page is open:
+## While the page is open:
 
 Shortcut        | Action
 --------------- | ------
 **ALT+SHIFT+S** | Focus on the search field.
-**ALT+SHIFT+C** | Clear the search field.
+**ALT+SHIFT+A** | Clear the search field.
 
-While the search field has focus:
+_Google Chrome: You may have to configure these yourself via the `Keyboard Shortcuts` link at the bottom of the extensions page._
+
+## While the search field has focus:
 
 Shortcut       | Action
 -------------- | ------
