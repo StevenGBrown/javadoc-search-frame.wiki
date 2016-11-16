@@ -23,7 +23,7 @@ After building:
 
 Open `test/test.html` in an internet browser to run the unit tests. The unit tests can be run without building.
 
-When testing manually, see [Features](Features.md) for a list of test cases.
+When testing manually, see [[Features]] for a list of test cases.
 
 # How to Release #
 
@@ -35,4 +35,4 @@ When testing manually, see [Features](Features.md) for a list of test cases.
   * Use Git to tag the release changeset. Push the tag.
   * Upload the Greasemonkey user script to Greasy Fork.
   * Upload the Google Chrome extension to the developer dashboard.
-  * Update the [Releases](Releases.md) wiki page.
+  * Update the [[Releases]] wiki page.
