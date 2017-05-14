@@ -3,15 +3,11 @@
 Install:
   * Git (https://git-scm.com/)
   * Python 2 (http://www.python.org/)
-  * Closure Linter (https://developers.google.com/closure/utilities/)
 
 Make a local clone of the GitHub repository.
 
-To build on Linux:
+Build the script:
 > `python build.py`
-
-To build on Windows, specify the path to Closure Linter:
-> `python build.py --linter=<DIR>`
 
 # How to Run #
 
