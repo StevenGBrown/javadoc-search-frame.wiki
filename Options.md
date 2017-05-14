@@ -6,7 +6,6 @@ Options:
 
 Option  | Description
 ------- | -----------
-**auto\_open** | Automatically open the first package or class in the list after each search or wait for the Enter key to be pressed.
 **hide\_package\_frame** | If the package frame is not hidden, only the classes list can be searched.
 **class\_menu** | Menu displayed when pressing the `@` key if a class if currently displayed at the top of the search list. See the _Configuring the menu options_ section for more information.
 **package\_menu** | Menu displayed when pressing the `@` key if a package is currently displayed at the top of the search list. See the _Configuring the menu options_ section for more information.
