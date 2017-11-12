@@ -1,3 +1,7 @@
+## 1.6.3 (12 Nov 2017)
+
+  * Support for Greasemonkey 4.
+
 ## 1.6.2 (14 May 2017)
 
   * Fix the members and keywords search for Javadoc generated with Java 9.
