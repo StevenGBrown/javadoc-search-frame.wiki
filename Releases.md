@@ -1,3 +1,8 @@
+## 1.6.4 (14 Jan 2018)
+
+  * Search field now stays at the top of the frame.  
+    _Contributed by [zergar](https://github.com/zergar). Thanks!_
+
 ## 1.6.3 (12 Nov 2017)
 
   * Support for Greasemonkey 4.
