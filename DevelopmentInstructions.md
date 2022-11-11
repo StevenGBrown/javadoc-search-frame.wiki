@@ -13,8 +13,15 @@ This also runs the tests and checks the formatting.
 # How to Run #
 
 After building:
-  * The `target/userscript` directory will contain the Userscript. Open this script in Mozilla Firefox to install it.
-  * The `target/googlechrome` directory will contain a ZIP file which can be loaded into Google Chrome. Open the `Tools -> Extensions` page and turn on `Developer Mode`.
+
+  * The `dist/userscript` directory will contain the Userscript.
+    - Enable the Tampermonkey extension in Mozilla Firefox.
+    - Open the script in the browser to install it.
+
+  * The `dist/googlechrome` directory will contain the Google Chrome extension.
+    - Open the `Tools -> Extensions` page.
+    - Turn on `Developer Mode`.
+    - Click on `Load unpacked` and select the `dist/googlechrome` directory.
 
 # How to Test #
 
