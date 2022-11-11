@@ -1,3 +1,14 @@
+Note: New releases of the Google Chrome extension won't be available until they have passed the Chrome Web Store review process.
+
+## 1.7.0 (11 Nov 2022)
+
+  * **Support for GradleDoc.**  
+    Recognise the script links on pages created by GradleDoc. ([#15](/StevenGBrown/javadoc-search-frame/issues/15))
+
+Google Chrome extension:
+  * Migrate to Manifest V3 because support for Manifest V2 extensions will be phased out in 2023.
+  * Requires Google Chrome 88 or later.
+
 ## 1.6.4 (14 Jan 2018)
 
   * Search field now stays at the top of the frame.  
