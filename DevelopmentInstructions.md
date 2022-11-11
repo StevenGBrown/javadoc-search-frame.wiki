@@ -1,34 +1,44 @@
 # How to Build #
 
-Install:
+Requirements:
   * Git (https://git-scm.com/)
-  * Python 2 (http://www.python.org/)
-
-Make a local clone of the GitHub repository.
+  * Node 18 or later (https://nodejs.org/)
+  * npm 8 or later (https://www.npmjs.com/)
 
 Build the script:
-> `python build.py`
+> `npm run build`
+
+This also runs the tests and checks the formatting.
 
 # How to Run #
 
 After building:
-  * The `target/greasemonkey` directory will contain the Greasemonkey user script. Open this script in Mozilla Firefox to install it.
+  * The `target/userscript` directory will contain the Userscript. Open this script in Mozilla Firefox to install it.
   * The `target/googlechrome` directory will contain a ZIP file which can be loaded into Google Chrome. Open the `Tools -> Extensions` page and turn on `Developer Mode`.
 
 # How to Test #
 
-Open `test/test.html` in an internet browser to run the unit tests. The unit tests can be run without building.
+> `npm test`
 
 When testing manually, see [[Features]] for a list of test cases.
 
+# Formatting #
+
+The code is formatted with Prettier.
+
+Format the code:
+> `npm run format`
+
+Check whether the code is formatted correctly:
+> `npm run format-check`
+
 # How to Release #
 
-(These instructions are for my benefit. Only I can upload these files.)
+(Requires access to the Greasy Fork and Google accounts.)
 
-  * Update the version number in the `version.txt` file.
   * Run the build (see How to Build).
-  * Perform a final test (see How to Test).
-  * Use Git to tag the release changeset. Push the tag.
-  * Upload the Greasemonkey user script to Greasy Fork.
+  * Use Git to tag the release commit. Push the tag.
+  * Download the build artifacts from the Github build.
+  * Upload the Userscript to Greasy Fork.
   * Upload the Google Chrome extension to the developer dashboard.
   * Update the [[Releases]] wiki page.
