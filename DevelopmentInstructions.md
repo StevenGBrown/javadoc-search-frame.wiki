@@ -43,9 +43,12 @@ Check whether the code is formatted correctly:
 
 (Requires access to the Greasy Fork and Google accounts.)
 
-  * Run the build (see How to Build).
-  * Use Git to tag the release commit. Push the tag.
+  * Tag the release commit and push. e.g.
+    ```
+    git tag -a 1.7.0 -m "1.7.0"
+    git push origin 1.7.0
+    ```
   * Download the build artifacts from the Github build.
-  * Upload the Userscript to Greasy Fork.
-  * Upload the Google Chrome extension to the developer dashboard.
+  * Upload the Userscript to [Greasy Fork](https://greasyfork.org/).
+  * Upload the Google Chrome extension to the [Chrome Web Store Developer Dashboard](https://chrome.google.com/webstore/devconsole/).
   * Update the [[Releases]] wiki page.
