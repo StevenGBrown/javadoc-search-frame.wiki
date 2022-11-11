@@ -46,7 +46,7 @@ Check whether the code is formatted correctly:
   * Tag the release commit and push. e.g.
     ```
     git tag -a 1.7.0 -m "1.7.0"
-    git push origin 1.7.0
+    git push --follow-tags
     ```
   * Download the build artifacts from the Github build.
   * Upload the Userscript to [Greasy Fork](https://greasyfork.org/).
